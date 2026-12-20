@@ -30,7 +30,37 @@ Refletir sobre estratégias de defesa e prevenção contra malwares;
 - **O que faz:** Gera arquivos de teste, simula a criptografia e cria uma mensagem de "resgate".
 - **Contramedida demonstrada:** Script de descriptografia para restaurar os arquivos, reforçando a importância de backups.
 
+>**Passo a passo**
+>
+>
+1- Escrevemos o código de criptografia
+
+
+![Criptografia](images/criptografia.jpeg)
+
+
+2- Criamos 2 arquivos de texto que desejamos criptografar. Nesse exemplo, utilizamos um para dados confidenciais e outro para senhas.
+
+
+![Dados Confidenciais](images/dados_confidenciais.jpeg)
+
+3- Executamos o código com **python (ou py) run .\nomedoarquivo.py**
+
+
+![Execução do codigo](images/execucao_codigo.jpeg)
+
+Ao executarmos o código, ele automaticamente cria o arquivo LEIAISSO.TXT, com instruções de resgate para a vítima.
+
+
+4- Criamos o código de descriptografia
+
+![Descriptografia](images/descriptografia.jpeg)
+
+5- Rodamos o código com **python (ou py) run .\nomedoarquivo.py** e vemos os dados confidenciais e as senhas descriptografados.
+
+![Rodar Descriptografia](images/rodar_descriptografia.jpeg)
+
+
 ### 2. Keylogger Simulado
 - **O que faz:** Registra eventos de teclado em um arquivo de log local (simulação controlada), e envia para o e-mail desejado a cada 60 segundos.
 - **Contramedida demonstrada:** O próprio antivírus da máquina precisou ser desligado para essa experiência, o que demonstra a importância de manter sempre os antivírus e firewalls atualizados para se prevenir contra este tipo de ataque.
-
