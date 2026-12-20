@@ -71,7 +71,7 @@ Ao executarmos o código, ele automaticamente cria o arquivo LEIAISSO.TXT, com i
 1- Escrevemos o código do Keylogger para que registre as teclas comuns e ignore outras como shift, alt e tab, que deixariam o log poluído e confuso.
 
 
-![Código Keylogger](images/codigo_keylogger.jpeg)
+![Código Keylogger](images/codigo_keylogger.png)
 
 
 2- Podemos deixar o código invisível para o alvo substituindo .py por .pyw
